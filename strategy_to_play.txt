@@ -1,0 +1,101 @@
+BIG EARS FROM THE DEEP — HOW TO PLAY (TACTICS)
+=====================================
+
+This is a listening game, not a shooting game. The enemy that hears you first
+usually wins. Your ears (headphones) tell you what your eyes (the scope)
+cannot. Master the audio and you will survive; ignore it and you will be
+sunk by something you never saw.
+
+
+1. THE GOLDEN RULE: STAY QUIET
+------------------------------
+  * Cavitation is your enemy. Speed = noise = death. Transit at low throttle
+  * Aim your passive sonar with Q/E (the "ear") toward a bearing to hear that arc far better, and press H to STREAM the towed hydrophone array — it is much more sensitive than the bow sonar.
+    (W gently, never full) and you stay hard to find.
+  * Periscope depth (Z, 15 m) is your friend: you hear BEST when shallow.
+    Diving deep (C, 220 m) makes you quieter to enemies BUT also makes YOU
+    half-deaf — you stop hearing distant contacts. So: listen shallow, dive
+    only to evade.
+  * A stationary submarine is easy to localize. Keep a slow, irregular
+    course; never sit still.
+
+
+2. READ THE SOUNDCAPE
+---------------------
+  * Screw cavitation (rough, rhythmic rumble): a ship, submarine, or
+    torpedo. Pitch rises as it comes closer and as it turns across your bow.
+  * Whale song (slow, melodic, pitched sweeps): biology. Do not waste a
+    torpedo on it — but it proves your passive sonar works.
+  * Rotor thump (steady low pulsing from "above"): an ASW helicopter. It
+    can kill you; treat it as a priority threat.
+  * A sharp PING and its ECHO: someone is using active sonar. If it is yours
+    (you pressed P) it gives you exact range; if it is theirs, THEY now know
+    roughly where you are.
+  * WHOOSH (rising screech): an incoming missile. Crash dive and noisemaker
+    NOW.
+  * BOOM: a detonation — yours hitting, or something hitting you.
+
+
+3. USE ACTIVE SONAR SPARINGLY
+-----------------------------
+  * Pressing P sends a ping that returns an exact range on every contact in
+    ~30 km. Invaluable for a firing solution.
+  * But it also screams your position to every passive listener in range.
+    Never ping while an enemy is already close, and never ping more than you
+    must. Prefer to close the distance passively, then ping once to range
+    and fire.
+
+
+4. BUILD A SENSOR NET WITH SONOBUOYS
+------------------------------------
+  * Deploy sonobuoys (B) as you advance, leaving them behind you like bread
+    crumbs. Each one listens and pings on its own for 10 minutes, extending
+    your detection well beyond your own hull — without exposing the boat.
+  * A buoy's active ping reveals range to whatever is near it, feeding your
+    track table. This is the safe way to maintain situational awareness.
+
+
+5. TARGETING AND FIRING
+-----------------------
+  * TAB through contacts and pick the real threats: enemy submarines and
+    warships first, then helicopters. (Merchant/cargo types are not in this
+    scenario's order of battle, but any red track is dangerous.)
+  * Torpedoes have ~25 km range and ~55 kn speed. Fire (SPACE) only when the
+    track is within range and you have a decent bearing; the torpedo homes
+    on the target's last known position.
+  * Time compression (T) is your friend for long transits but a liability in
+    a fight — drop to 1x the moment a red track appears so you can react.
+
+
+6. DEFENCE — WHEN THEY HAVE YOU
+--------------------------------
+  * A RED track means an enemy has a firing solution or a weapon is inbound.
+    Do not ignore it.
+  * Incoming torpedo or helo: CRASH DIVE (C) to 220 m and drop a NOISEMAKER
+    (N) astern. The decoy masks your screw noise and SEDUCES the torpedo onto
+    itself - the torpedo detonates on the decoy and your submarine is unharmed
+    (the run does NOT end). Keep evading hard as well.
+    your true position.
+  * Against air-launched missiles (the whoosh): go deep and fast, turn hard,
+    and noisemaker. You cannot outrun them, but you can be a harder target.
+  * Keep moving and vary depth; a submarine that holds one depth and heading
+    is a sitting duck.
+
+
+7. A SIMPLE WINNING PATTERN
+---------------------------
+  a) Start at periscope depth, low throttle. Listen for 30–60 s.
+  b) TAB to the loudest/closest enemy, creep toward it silently.
+  c) Drop sonobuoys behind you to keep eyes on the rest of the group.
+  d) At ~20 km, ping once (P), confirm range, SPACE a torpedo.
+  d2) You also carry stand-off missiles: select **4 = TOMAHAWK** (sub-to-ship
+     cruise missile, ~220 km range) or **5 = SAM** (sub-to-air, vs the ASW
+     helicopter) with the number keys, then SPACE to fire the selected weapon.
+     Tomahawks let you strike a surface ship from far away; a SAM can knock
+     down the helo before it gets a sonar fix on you.
+  e) The instant anything goes red or you hear a whoosh/thump, dive (C) and
+     noisemaker (N); resume hunting at periscope depth once it is clear.
+  f) Repeat until the surface action group is gone — or you are.
+
+
+REMEMBER: in the deep, the silent boat lives. Make them hear you last.

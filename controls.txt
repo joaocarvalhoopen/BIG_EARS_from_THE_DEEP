@@ -1,0 +1,96 @@
+BIG EARS FROM THE DEEP — CONTROL REFERENCE
+=============================================
+
+Headphones are required. Passive sonar is your primary sensor: a contact that
+is LOUD and CENTERED is close and ahead; a faint contact far to one side is
+distant. Steer your sonar "ear" and listen. The submarine has a BOW sonar and
+a TOWED HYDROPHONE ARRAY — the towed array is far more sensitive.
+
+On launch you get an interactive SOUND TUTORIAL — listen to each contact
+type, then SPACE / ENTER to continue, ESC to skip. Wear headphones.
+
+
+MOVEMENT / STEERING
+--------------------
+  W / S ............ tap to raise / lower ordered speed (it HOLDS; S = reverse)
+  A / D ............ rudder left / right (turns the boat, even at low speed)
+  Q / E ............ ROTATE the DIRECTIONAL SONAR EAR (a 3-line cone) --
+                     focus your hearing on one bearing; contacts there are
+                     louder & more centred, and you hear even MORE with the
+                     towed hydrophone array streamed
+  R / F ............ tap to rise / deepen (set & hold)
+  Z / C / X ........ periscope depth / crash dive / surface
+
+
+SONAR / ARRAY
+-------------
+  H ................ EXTEND / COLLECT the towed hydrophone array (STREAM / STOW).
+  The ASW HELICOPTER shows on the scope and map as a rotor-disc symbol with an
+  'H' — engage it with a SAM (weapon 5): select 5, then SPACE.
+                     When streamed it shows as a YELLOW LINE WITH DOTS trailing
+                     astern, is far more sensitive than the bow sonar, and caps
+                     top speed at half. Needs way on to stream.
+  P ................ ACTIVE SONAR ping — reveals exact range, but reveals YOU
+  LEFT-CLICK ...... select a contact (on the map, on the scope, or in the
+                     right-hand target list)
+
+
+WEAPONS
+--------
+  SPACE ........... fire the SELECTED weapon (torpedo / Tomahawk / SAM / buoy / decoy)
+  B ............... deploy sonobuoy (extends passive sonar)
+  N ............... deploy NoiseMaker decoy (astern) - when a torpedo is
+                     inbound it SEDUCES the torpedo onto the decoy; the torpedo
+                     EXPLODES ON THE DECOY (your sub is safe - the run continues);
+                     turn hard too
+  TAB / LEFT-CLICK  cycle / pick target contact
+  1 / 2 / 3 / 4 / 5  select weapon:
+                       1 torpedo, 2 sonobuoy, 3 noisemaker,
+                       4 TOMAHAWK (sub-to-ship cruise missile),
+                       5 SAM (sub-to-air missile, vs helicopter/aircraft)
+
+
+MAP / CAMERA
+------------
+  Arrow keys ...... pan map
+  Mouse drag ..... pan map (drag on empty water; click on a contact selects it)
+  Mouse wheel .... zoom in / out
+  [  /  ] ........ zoom out / in
+  G .............. re-center map on your submarine
+
+
+GAME
+----
+  T ............... cycle time compression (1/2/4/8x)
+  F1 ............. toggle this help
+  ESC ............ close the help screen, or skip the tutorial
+                   (ESC never pauses or ends the game)
+  F10 ............ EXIT the program
+  R ............... restart after victory / defeat
+
+
+
+ON-SCREEN MARKERS
+-----------------
+  Your submarine . green triangle at the map centre with a green HEADING
+                     LINE showing its current direction, plus a centre dot.
+  Towed array ..... when streamed, a YELLOW LINE WITH DOTS behind the boat.
+  Torpedo ......... green/red triangle "T" with a velocity vector (line of travel).
+  Missile (ASM/AAM) red/green triangle "M" with a velocity vector.
+  Sonobuoy ........ yellow ring "B" with a short mast.
+
+RIGHT-HAND TARGET PANEL
+------------------------
+  Every tracked contact appears in the list on the right, colour-coded:
+  red = threat, orange = enemy, blue = friendly, white = unknown. The
+  selected target shows its full read-out: classification, bearing, range,
+  course, speed and depth.
+
+QUICK START
+-----------
+  1. Put on headphones (F1 if the help is not shown).
+  2. Sit at periscope depth (Z). Press H to STREAM the towed array.
+  3. Use Q / E to aim the sonar ear; listen. Red = threat.
+  4. LEFT-CLICK a contact, or TAB, to mark it; creep toward it quietly.
+  5. Inside torpedo range (~25 km), SPACE to fire. Crash-dive (C) and drop a
+     NoiseMaker (N) if a torpedo or helo is closing.
