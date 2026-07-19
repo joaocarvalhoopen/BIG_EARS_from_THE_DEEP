@@ -111,6 +111,7 @@ Full reference in [`controls.txt`](controls.txt); tactics in
 
 ## Project Layout
 
+```
 submarine_game_2/
 ├── Makefile
 ├── README.md
